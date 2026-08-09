@@ -1,0 +1,6 @@
+node_modules
+.env
+data/*.xlsx
+tmp
+npm-debug.log
+

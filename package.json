@@ -1,0 +1,20 @@
+{
+  "name": "mahjong-lineup-notifier",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Scheduled Discord notifier for mahjong lineup Excel files.",
+  "main": "src/notify.js",
+  "scripts": {
+    "export-lineup": "node src/export-lineup.js",
+    "notify": "node src/notify.js",
+    "serve": "node src/interactions-server.js",
+    "register-commands": "node src/register-commands.js",
+    "check": "node --check src/notify.js && node --check src/export-lineup.js && node --check src/interactions-server.js && node --check src/register-commands.js && node --check src/config.js && node --check src/load-workbook.js && node --check src/lineup.js && node --check src/discord.js && node --check src/ask.js"
+  },
+  "dependencies": {
+    "@google-cloud/storage": "^7.16.0",
+    "exceljs": "^4.4.0",
+    "google-auth-library": "^9.15.1",
+    "tweetnacl": "^1.0.3"
+  }
+}
