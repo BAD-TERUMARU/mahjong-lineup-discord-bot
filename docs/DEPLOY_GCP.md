@@ -50,7 +50,7 @@ gcloud run jobs deploy mahjong-lineup-notifier `
   --source . `
   --region <region> `
   --set-env-vars "TIMEZONE=Asia/Tokyo,LINEUP_SOURCE=gcs,GCS_BUCKET=<bucket-name>,GCS_OBJECT=lineup/lineup.xlsx,SCHEDULE_SHEET=schedule,MASTER_SHEET=master,DRY_RUN=false" `
-  --set-secrets "DISCORD_TOKEN=discord-token:latest" `
+  --set-secrets "DISCORD_TOKEN=<discord-token-secret>:latest" `
   --set-env-vars "DISCORD_CHANNEL_ID=<channel-id>"
 ```
 
